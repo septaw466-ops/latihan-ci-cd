@@ -10,5 +10,11 @@ def kurang(a, b):
     return a - b
 
 
+def bagi(a, b):
+    if b == 0:
+        return 0
+    return a / b
+
+
 hasil = tambah(2, 3)
 print(hasil)
